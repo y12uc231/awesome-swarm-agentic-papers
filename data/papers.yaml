@@ -9462,6 +9462,12 @@
   authors: Zhao et al.
   section: memory_knowledge
   note: Benchmark of memory-sharing boundaries across MAS topologies.
+- title: 'Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction'
+  arxiv: "2611.10439"
+  date: 2026-11
+  authors: Wang et al.
+  section: memory_knowledge
+  note: Distills independent user-agent trajectories into lessons, assigns each to a user-agent pair, user, agent or global scope, and adds CrossLearnBench to test shared learning, user preferences and privacy.
 - title: Adapting LLM Agents with Universal Feedback in Communication
   arxiv: "2310.01444"
   date: 2023-10

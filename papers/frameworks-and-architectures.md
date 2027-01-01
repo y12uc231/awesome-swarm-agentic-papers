@@ -1,6 +1,6 @@
 # Frameworks & Architectures
 
-[⬅ Back to the main list](../README.md) · 273 papers, newest first within each section.
+[⬅ Back to the main list](../README.md) · 274 papers, newest first within each section.
 
 *How LLM agents are organized, connected and coordinated.*
 
@@ -8,7 +8,7 @@
 - [Orchestration, Hierarchies & Agent Swarms](#orchestration-hierarchies--agent-swarms) (75)
 - [Automated Design & Search of Agentic Systems](#automated-design--search-of-agentic-systems) (59)
 - [Communication Topology, Protocols & Latent Communication](#communication-topology-protocols--latent-communication) (72)
-- [Memory & Knowledge Sharing](#memory--knowledge-sharing) (30)
+- [Memory & Knowledge Sharing](#memory--knowledge-sharing) (31)
 
 ## Multi-Agent Frameworks & Role-Playing
 
@@ -267,6 +267,7 @@
 
 ## Memory & Knowledge Sharing
 
+- `2026-11` **[Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439)** — Wang et al.<br>Distills independent user-agent trajectories into lessons, assigns each to a user-agent pair, user, agent or global scope, and adds CrossLearnBench to test shared learning, user preferences and privacy.
 - `2026-09` **[CoMemBench: Benchmarking Collaborative Memory Boundaries across Multi-Agent Workflow Topologies](https://arxiv.org/abs/2609.32192)** — Zhao et al.<br>Benchmark of memory-sharing boundaries across MAS topologies.
 - `2026-09` **[Agora: Git as Shared Memory for Collective AutoResearch](https://arxiv.org/abs/2609.18094)** — Zhang et al. · [[code](https://github.com/yifanzhang-pro/Agora)]<br>Stores research agents' results, hypotheses, and verifications as an append-only Git DAG; 13 unassigned LLM workers used it for 12 days on weight transfer.
 - `2026-06` **[Multi-Agent Transactive Memory](https://arxiv.org/abs/2606.19911)** — Kim et al.<br>Producer agents deposit trajectories; consumer agents retrieve without joint training.

@@ -1,10 +1,10 @@
 # Awesome Swarm Agentic Papers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-![papers](https://img.shields.io/badge/papers-2187-blue) ![updated](https://img.shields.io/badge/updated-Oct%202026-green) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing) [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](#license)
+![papers](https://img.shields.io/badge/papers-2188-blue) ![updated](https://img.shields.io/badge/updated-Oct%202026-green) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing) [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](#license)
 
 A curated list of papers on **multi-agent and swarm agentic systems**: many agents (LLM-based or not) that work together, argue, compete, or are trained as a group. It runs from early game theory, multi-agent systems and swarm intelligence to recent LLM agent societies, and covers **frameworks, orchestration, automated system design, debate, training (RL, fine-tuning, self-play), data synthesis, evaluation, simulation, safety and applications**.
 
-- **2,187 papers** in total. 2,019 of them are from 2022 or later.
+- **2,188 papers** in total. 2,020 of them are from 2022 or later.
 - Every paper link and code link was checked. arXiv IDs were checked against arXiv, DOIs against Crossref, other paper pages by loading them, and code links against GitHub.
 - Each one-line note on an arXiv paper was written from, or checked against, that paper's abstract. Papers withdrawn on arXiv are left out.
 - For arXiv papers, titles and dates come from arXiv. Titles are the current arXiv versions, so a few differ from the name a paper is best known by. Dates are the first arXiv version. Papers that are not on arXiv, or were posted there years after publication, show their publication year instead.
@@ -353,7 +353,7 @@ The table covers 2022 onward. The topic pages also hold 168 earlier papers, goin
 | 2023 | 162 |
 | 2024 | 433 |
 | 2025 | 834 |
-| 2026 | 566 |
+| 2026 | 567 |
 
 ## Contents
 
@@ -366,12 +366,12 @@ The table covers 2022 onward. The topic pages also hold 168 earlier papers, goin
 - [Swarm Intelligence](papers/swarm-intelligence.md) (52)
   - [Classic Swarm Intelligence & Swarm Robotics](papers/swarm-intelligence.md#classic-swarm-intelligence--swarm-robotics) (25)
   - [LLM Agent Swarms & Swarm-Inspired Methods](papers/swarm-intelligence.md#llm-agent-swarms--swarm-inspired-methods) (27)
-- [Frameworks & Architectures](papers/frameworks-and-architectures.md) (273)
+- [Frameworks & Architectures](papers/frameworks-and-architectures.md) (274)
   - [Multi-Agent Frameworks & Role-Playing](papers/frameworks-and-architectures.md#multi-agent-frameworks--role-playing) (37)
   - [Orchestration, Hierarchies & Agent Swarms](papers/frameworks-and-architectures.md#orchestration-hierarchies--agent-swarms) (75)
   - [Automated Design & Search of Agentic Systems](papers/frameworks-and-architectures.md#automated-design--search-of-agentic-systems) (59)
   - [Communication Topology, Protocols & Latent Communication](papers/frameworks-and-architectures.md#communication-topology-protocols--latent-communication) (72)
-  - [Memory & Knowledge Sharing](papers/frameworks-and-architectures.md#memory--knowledge-sharing) (30)
+  - [Memory & Knowledge Sharing](papers/frameworks-and-architectures.md#memory--knowledge-sharing) (31)
 - [Debate & Collaborative Reasoning](papers/debate-and-collaborative-reasoning.md) (229)
   - [Multi-Agent Debate](papers/debate-and-collaborative-reasoning.md#multi-agent-debate) (87)
   - [Debate for Scalable Oversight](papers/debate-and-collaborative-reasoning.md#debate-for-scalable-oversight) (27)
